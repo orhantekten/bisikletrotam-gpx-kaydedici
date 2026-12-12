@@ -73,3 +73,12 @@ See [SECURITY.md](SECURITY.md) for details.
 # BisikletRotam
 
 **Gösterişe Değil, Yola Odaklan.**
+
+## File Integrity Verification
+
+SHA-256 checksum:
+
+`329a8578f75898a4fc34b907b7e69a644df85cd1fd8a76b3f4e856ff4521dc4f`
+
+You can verify the downloaded APK using SHA-256
+to ensure that the file has not been modified.
